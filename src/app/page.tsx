@@ -11,6 +11,7 @@ import { ConsultationCTA } from "@/components/sections/ConsultationCTA";
 import { Testimonial } from "@/components/sections/Testimonial";
 import { Visit } from "@/components/sections/Visit";
 import { Instagram } from "@/components/sections/Instagram";
+import { ReachOut } from "@/components/sections/ReachOut";
 import { Footer } from "@/components/sections/Footer";
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
       <Navigation />
       <main>
         <Hero />
+        <ReachOut />
         <Instagram />
         <Expertise />
         <Approach />

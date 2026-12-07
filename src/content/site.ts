@@ -152,3 +152,39 @@ export const instagram = {
     { code: "DdYyQfUzQKu", category: "Psychology", title: "The Manipulation Trap", poster: "/images/reels/reel-4.jpg", video: "/videos/reel-4.mp4" },
   ],
 };
+
+/** "You don't have to manage it all" — the practice's own copy. Each block opens WhatsApp. */
+export const reachOut = {
+  intro:
+    "If one of these feels familiar, tap it. It opens a private WhatsApp conversation with Sonali \u2014 no forms, no waiting rooms, just a first message.",
+  moments: [
+    {
+      title: "Life threw you something you never prepared for.",
+      body: [
+        "And somehow, you\u2019re still expected to answer emails, make dinner, show up for your family, and go about your day.",
+        "Our time together can be somewhere you don\u2019t have to pretend you\u2019re managing it all.",
+      ],
+      cta: "Talk it through",
+      message: "Hello Sonali, something difficult has happened and I\u2019d like to talk it through with you.",
+    },
+    {
+      title: "Lying awake at night, replaying conversations.",
+      body: [
+        "Maybe you\u2019re lying awake at night replaying conversations, weighing your options, and wondering if you\u2019re making the right decisions.",
+        "Therapy can give you somewhere to sort through all of those thoughts without having to carry them around all week.",
+      ],
+      cta: "Sort through your thoughts",
+      message: "Hello Sonali, I\u2019ve been lying awake replaying things and weighing decisions. I\u2019d like to book a session.",
+    },
+    {
+      title: "Feeling like a broken record.",
+      body: [
+        "Maybe you\u2019ve talked to your friends about what\u2019s going on so many times that you\u2019re starting to feel like a broken record.",
+        "You want more than another pep talk or someone telling you what they think you should do.",
+      ],
+      cta: "Get more than a pep talk",
+      message: "Hello Sonali, I\u2019ve talked to friends about what\u2019s going on, but I need more than a pep talk. I\u2019d like to book a session.",
+    },
+  ],
+  closingMessage: "Hello Sonali, I\u2019d like to work through what\u2019s keeping me stuck. Could I book a consultation?",
+};
