@@ -156,7 +156,7 @@ export const instagram = {
 /** "You don't have to manage it all" — the practice's own copy. Each block opens WhatsApp. */
 export const reachOut = {
   intro:
-    "If one of these feels familiar, tap it. It opens a private WhatsApp conversation with Sonali \u2014 no forms, no waiting rooms, just a first message.",
+    "And somehow, you\u2019re still expected to answer emails, make dinner, show up for your family, and go about your day. Our time together can be somewhere you don\u2019t have to pretend you\u2019re managing it all.",
   moments: [
     {
       title: "Life threw you something you never prepared for.",
