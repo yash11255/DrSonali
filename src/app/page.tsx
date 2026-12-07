@@ -20,8 +20,8 @@ export default function Home() {
       <Navigation />
       <main>
         <Hero />
-        <ReachOut />
         <Instagram />
+        <ReachOut />
         <Expertise />
         <Approach />
         <Philosophy />
